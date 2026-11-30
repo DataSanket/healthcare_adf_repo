@@ -227,7 +227,7 @@
 						{
 							"type": "Query",
 							"text": {
-								"value": "update ctrl.audit_log \nset STATUS='Failed', end_time=SYSDATETIME()\nwhere adf_run_id = '@{pipeline().parameters.adf_run_id}'and table_id = @{item().table_id}",
+								"value": "update ctrl.audit_log \nset STATUS='Success', end_time=SYSDATETIME(), records_written=@{activity('BRONZE TO SILVER').output.runOutput}\nwhere adf_run_id = '@{pipeline().parameters.adf_run_id}'and table_id = @{pipeline().parameters.table_id}",
 								"type": "Expression"
 							}
 						}
