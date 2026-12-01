@@ -1,0 +1,42 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "adfhealthcare12"
+		},
+		"AzureKeyVault1_properties_typeProperties_baseUrl": {
+			"value": "https://healthcare-KVault.vault.azure.net/"
+		},
+		"LS_ADLS_properties_typeProperties_url": {
+			"value": "https://healthcareproject12.dfs.core.windows.net/"
+		},
+		"LS_AzureSqlDatabase_properties_typeProperties_server": {
+			"value": "healthcare12-server.database.windows.net"
+		},
+		"LS_AzureSqlDatabase_properties_typeProperties_database": {
+			"value": "sql-db-healthcare"
+		},
+		"LS_AzureSqlDatabase_properties_typeProperties_userName": {
+			"value": "sanket"
+		},
+		"LS_PostgreSql_properties_typeProperties_server": {
+			"value": "ep-hidden-voice-bi6h40ee-pooler.c-5.ap-southeast-1.aws.neon.tech"
+		},
+		"LS_PostgreSql_properties_typeProperties_database": {
+			"value": "neondb"
+		},
+		"LS_PostgreSql_properties_typeProperties_username": {
+			"value": "neondb_owner"
+		},
+		"LS_databricks_properties_typeProperties_existingClusterId": {
+			"value": "1127-121631-m98ilyaj"
+		},
+		"containerUri": {
+			"value": ""
+		},
+		"containerSasToken": {
+			"value": ""
+		}
+	}
+}
