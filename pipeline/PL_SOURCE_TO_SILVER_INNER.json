@@ -28,7 +28,7 @@
 						"referenceName": "AzureSqlTable1",
 						"type": "DatasetReference"
 					},
-					"firstRowOnly": false
+					"firstRowOnly": true
 				}
 			},
 			{
@@ -257,7 +257,7 @@
 				"userProperties": [],
 				"typeProperties": {
 					"expression": {
-						"value": "@not(equals(activity('Read Table Details').output.load_type, 'FULL'))",
+						"value": "@not(equals(activity('Read Table Details').output.firstRow.load_type, 'FULL'))",
 						"type": "Expression"
 					},
 					"ifTrueActivities": [
@@ -330,7 +330,7 @@
 				"userProperties": [],
 				"typeProperties": {
 					"expression": {
-						"value": "@not(equals(activity('Read Table Details').output.load_type, 'FULL'))",
+						"value": "@not(equals(activity('Read Table Details').output.firstRow.load_type, 'FULL'))",
 						"type": "Expression"
 					},
 					"ifTrueActivities": [
