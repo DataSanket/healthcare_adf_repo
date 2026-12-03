@@ -1020,6 +1020,23 @@
 										],
 										"scriptBlockExecutionTimeout": "02:00:00"
 									}
+								},
+								{
+									"name": "GOLD NOTEBOOK AS FAILED",
+									"type": "Fail",
+									"dependsOn": [
+										{
+											"activity": "SILVER TO GOLD",
+											"dependencyConditions": [
+												"Failed"
+											]
+										}
+									],
+									"userProperties": [],
+									"typeProperties": {
+										"message": "Gold notebook is failed",
+										"errorCode": "500"
+									}
 								}
 							]
 						}
